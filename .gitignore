@@ -1,0 +1,11 @@
+# Python environment & cache
+**/venv/
+**/__pycache__/
+*.pyc
+ai-engine/logs/
+
+# Large videos & generated/legacy datasets (exceed GitHub size limits)
+ai-engine/segmented_videos/
+ai-engine/data_legacy/
+ai-engine/data_augmented/
+ai-engine/*_20260609_171521/
